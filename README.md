@@ -107,7 +107,7 @@
 
 ### [POPO](https://github.com/port-slove)
 
-**Backend · Infrastructure · AI**  
+**Backend · Infrastructure**  
 2026.09 ~ 2026.11
 
 실시간 선박 데이터 기반 부산항 운영 최적화 AI 서비스
@@ -173,7 +173,7 @@
 
 - 정보처리산업기사
 - SQLD
-- 정보처리기능사
+- 프로그래밍기능사
 - 정보기기운용기능사
 - 리눅스마스터 2급
 - 컴퓨터활용능력 2급
