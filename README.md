@@ -15,44 +15,8 @@
 
 ## About Me
 
-- 백엔드 개발과 인프라 운영을 중심으로 활동하고 있습니다.
-- 실제 사용자가 있는 서비스의 개발, 배포, 운영 및 장애 대응을 경험했습니다.
-- 정해진 기술이나 설계 방식을 따르기보다 왜 필요한지, 현재 서비스에 적합한지를 고민합니다.
-- 보안, 데이터 정합성, 유지보수성을 고려한 시스템 설계에 관심이 있습니다.
-- 팀의 기술 의사결정과 협업 환경을 개선하고, 배운 것을 다음 개발자에게 전달하는 것을 중요하게 생각합니다.
-
----
-
-## Tech Stack
-
-### Primary
-
-| Field | Technologies |
-|---|---|
-| Backend | **Java, Spring Boot, JPA** |
-| Infrastructure | **Kubernetes, AWS** |
-| Database | **MySQL, PostgreSQL** |
-
-### Experience
-
-| Field | Technologies |
-|---|---|
-| Backend | Kotlin, Python, FastAPI, SQLAlchemy |
-| Data & Messaging | Redis, Redis Streams, Kafka, Flyway, pgvector |
-| Infrastructure | Docker, Helm, Argo CD, Vault, Terraform, GCP |
-| CI/CD | GitHub Actions, Cloud Build |
-| Frontend & App | React, Next.js, TypeScript, Zustand, Flutter |
-| AI | AWS Bedrock, LLM, RAG, Memory Architecture |
-
-### Engineering Interests
-
-- Domain-Driven Design
-- Hexagonal Architecture
-- Distributed Systems
-- Data Consistency
-- Security & Reliability
-- Infrastructure & GitOps
-- Performance Optimization
+- 백엔드 개발과 인프라 운영을 중심으로, 실제 서비스의 개발·배포·장애 대응을 경험했습니다.
+- 서비스에 맞는 설계를 고민하고, 운영하며 배운 것을 다음 개발자에게 전달합니다.
 
 ---
 
@@ -65,11 +29,11 @@
 
 교내 무인매점 주문·결제 시스템
 
-- 약 180명이 사용하는 교내 무인매점 주문·결제 시스템 개발 및 운영
+- 약 180명이 이용하는 교내 무인매점에서 매일 쓰이는 주문·결제 시스템 개발 및 운영
 - 주문 접근 제어 및 SSE 연결 관련 보안 결함 2건 수정
 - 통신 장애 시 결제 상태 복구 및 중복 결제 방지
 - Kubernetes 환경의 Vault·DNS 장애 원인 분석 및 재발 방지
-- 후배 개발자 인수인계를 위한 DevCoop Learn 단독 개발
+- 후배 개발자 인수인계를 위한 [DevCoop Learn](https://devcoop-learn.pages.dev) 단독 개발
 
 `Kotlin` `Spring Boot` `Kafka` `MySQL` `Kubernetes` `Argo CD` `Vault` `Flutter`
 
@@ -89,7 +53,7 @@
 
 `Java` `Spring Boot` `PostgreSQL` `pgvector` `Redis` `AWS Bedrock` `EC2` `GitHub Actions`
 
-### [Energy Tycoon](https://github.com/EH-ET)
+### [Energy Tycoon](https://github.com/EH-ET/EnergyTycoon)
 
 **Full-Stack · Infrastructure**  
 2025.05 ~ 2025.12
@@ -153,7 +117,40 @@
 | [STEP](https://github.com/Team-STEP) | 교사의 산업체 연계 업무를 지원하는 AI 서비스 |
 | [GBY Interpreter](https://gby-interpreter.netlify.app) | 한국어 기반 프로그래밍 언어 및 웹 인터프리터 |
 | [i-Balance](https://github.com/team-i-balance) | 생성형 AI 입력 데이터의 민감정보 탐지 및 보호 |
-| DevCoop Learn | 실제 운영 시스템 기반 개발자 교육 및 인수인계 플랫폼 |
+| [DevCoop Learn](https://devcoop-learn.pages.dev) | 실제 운영 시스템 기반 개발자 교육 및 인수인계 플랫폼 |
+
+---
+
+## Tech Stack
+
+### Primary
+
+| Field | Technologies |
+|---|---|
+| Backend | **Java, Spring Boot, JPA** |
+| Infrastructure | **Kubernetes, AWS** |
+| Database | **MySQL, PostgreSQL** |
+
+### Experience
+
+| Field | Technologies |
+|---|---|
+| Backend | Kotlin, Python, FastAPI, SQLAlchemy |
+| Data & Messaging | Redis, Redis Streams, Kafka, Flyway, pgvector |
+| Infrastructure | Docker, Helm, Argo CD, Vault, Terraform, GCP |
+| CI/CD | GitHub Actions, Cloud Build |
+| Frontend & App | React, Next.js, TypeScript, Zustand, Flutter |
+| AI | AWS Bedrock, LLM, RAG, Memory Architecture |
+
+### Engineering Interests
+
+- Domain-Driven Design
+- Hexagonal Architecture
+- Distributed Systems
+- Data Consistency
+- Security & Reliability
+- Infrastructure & GitOps
+- Performance Optimization
 
 ---
 
