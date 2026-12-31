@@ -2,8 +2,6 @@
 
 # zkors | 신은총
 
-**Backend & Infrastructure Developer**
-
 필요한 것은 직접 만들고, 만든 서비스는 끝까지 책임집니다.
 
 부산소프트웨어마이스터고등학교 5기  
